@@ -6,7 +6,8 @@
  "address": "https://printermuseum.github.io/other-models/",
  "source": "https://github.com/printermuseum/other-models",
  "museum": "https://printermuseum.xyz/",
- "card": "models/jubilee/card.jpg"
+ "card": "card.jpg",
+ "card_models": ["jubilee", "dice", "tiny-m", "kossel-mini"]
 },
 "simulations": [
 {"sim": "dice-benchy", "title": "3DBenchy on DICE", "printer": "DICE by René Jurack", "firmware": "René Jurack's own Smoothieware", "board": "a Cohesion3D Mini", "length": "57 min print", "card_at": 2500, "covers": true, "by": "Creative Tools and NTI Group"},
