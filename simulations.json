@@ -25,6 +25,7 @@
 {"build": "dice", "title": "Build the DICE", "about": "René Jurack's tiny metal printer in 150 steps, each with its parts", "card": "Put a DICE together step by step: 150 steps in 3D, each with the parts you need."},
 {"build": "tiny-m", "title": "Build the Tiny-M V4", "about": "A small CoreXY printer to build yourself, 2021 in 110 steps, each with its parts", "card": "Put a Tiny-M V4 by gsl12 together step by step: 110 steps in 3D, each with the parts you need."},
 {"build": "mkvs", "title": "Build the UltiBots Mini Kossel V-Slot", "about": "UltiBots' small delta kit of 2014 in 110 steps, each with its parts", "card": "Put a UltiBots Mini Kossel V-Slot by UltiBots together step by step: 110 steps in 3D, each with the parts you need."},
-{"build": "engravinator", "title": "Build the Engravinator", "about": "A small laser engraver from printer parts, by Maniacal Labs: 127 steps", "card": "Build Maniacal Labs' laser engraver step by step: 127 steps in 3D, each with the parts you need and the maker's own photo."}
+{"build": "engravinator", "title": "Build the Engravinator", "about": "A small laser engraver from printer parts, by Maniacal Labs: 127 steps", "card": "Build Maniacal Labs' laser engraver step by step: 127 steps in 3D, each with the parts you need and the maker's own photo."},
+{"build": "kossel-mini", "title": "Build the Mini Kossel", "about": "Johann C. Rocholl's small delta of 2013 in 82 steps, each with its parts", "card": "Put a Mini Kossel together step by step: 82 steps in 3D, each with the parts you need."}
 ]
 }

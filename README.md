@@ -12,7 +12,7 @@ Printers by single designers and small makers in their own CAD, in the browser: 
 | Tiny-M V4 | [model](https://printermuseum.github.io/other-models/models/tiny-m/) | [guide](https://printermuseum.github.io/other-models/guides/tiny-m/) |  |
 | UltiBots Mini Kossel V-Slot | [model](https://printermuseum.github.io/other-models/models/mkvs/) | [guide](https://printermuseum.github.io/other-models/guides/mkvs/) |  |
 | The Engravinator, a laser engraver | | [guide](https://printermuseum.github.io/other-models/guides/engravinator/) | |
-| Mini Kossel | [model](https://printermuseum.github.io/other-models/models/kossel-mini/) |  |  |
+| Mini Kossel | [model](https://printermuseum.github.io/other-models/models/kossel-mini/) | [guide](https://printermuseum.github.io/other-models/guides/kossel-mini/) |  |
 
 The history, the specifications and the original files are in the [Printer Museum Archives](https://printermuseum.xyz/). The pages load the museum's shared [viewer](https://github.com/printermuseum/viewer).
 
@@ -28,7 +28,7 @@ Each printer keeps the licence of its design. Please credit its makers.
 | `models/mkvs` (also the build guide) | UltiBots' print files of the [Mini Kossel V-Slot](https://github.com/printermuseum/MKVS), after the Mini Kossel by Johann C. Rocholl. **No licence statement found.** Mechanism, wiring, hardware and the guide are ours. Credits: `models/mkvs/CREDITS.md` |
 | `models/engravinator` (the build guide) | [The Engravinator](https://github.com/ManiacalLabs/Engravinator) by Maniacal Labs (Adam Haile, Patrick Connelly), [CERN OHL 1.2](https://ohwr.org/cern_ohl_v_1_2.txt), changed: put together in CAD with screws, wiring and electronics added. Photos by Maniacal Labs from their [build guide](https://github.com/ManiacalLabs/Engravinator.com), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); the steps are written after that guide and carry the same licence |
 | 3DBenchy | public domain, by Creative Tools and NTI Group |
-| `models/kossel-mini` | Johann C. Rocholl's [Mini Kossel](https://github.com/jcrocholl/kossel), GPL 3.0. Boards: RAMPS 1.4 by Johnny Russell, GPL; Arduino Mega by Arduino, CC BY-SA 4.0. Joints, wiring and fitted hardware are ours, also GPL 3.0. [Editable source](https://github.com/printermuseum/other-models/releases/tag/kossel-mini), credits: `models/kossel-mini/CREDITS.md` |
+| `models/kossel-mini` (also the build guide) | Johann C. Rocholl's [Mini Kossel](https://github.com/jcrocholl/kossel), GPL 3.0. Boards: RAMPS 1.4 by Johnny Russell, GPL; Arduino Mega by Arduino, CC BY-SA 4.0. Joints, wiring and fitted hardware are ours, also GPL 3.0. [Editable source](https://github.com/printermuseum/other-models/releases/tag/kossel-mini), credits: `models/kossel-mini/CREDITS.md` |
 
 `origin.json` in each model's folder says what was compared with the maker's files, and what differs and why. The designers have no part in this project.
 

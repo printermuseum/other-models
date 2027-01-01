@@ -14,3 +14,7 @@ We chose RAMPS 1.4 on an Arduino Mega because the album board could not be ident
 * The sleeve anchor is estimated from the breakout position.
 
 The page and card pictures are new renders of this reconstruction. No album images, manufacturer photography or separate logo artwork are included. The viewer uses Three.js under its included MIT licence.
+
+## Assembly guide
+
+Printer Museum wrote the interactive guide and adapted the assembly stock from this model under GPL 3.0. The guide scripts adapt the supplied GPL 3.0 Ender-3 examples. The board and library notices above continue to apply. No manufacturer participation is implied.
