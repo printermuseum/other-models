@@ -2,7 +2,7 @@
 "site": {
  "title": "Other makers",
  "back": "All these printers",
- "about": "Printers by single designers and small makers in their own CAD: Jubilee, DICE, Tiny-M, the Mini Kossel V-Slot and the Engravinator. Move them by hand or build one step by step.",
+ "about": "Printers by single designers and small makers in their own CAD: Jubilee, DICE, Tiny-M, two Mini Kossels and the Engravinator. Move them by hand or build one step by step.",
  "address": "https://printermuseum.github.io/other-models/",
  "source": "https://github.com/printermuseum/other-models",
  "museum": "https://printermuseum.xyz/",
@@ -17,7 +17,8 @@
 {"model": "dice", "title": "DICE", "about": "Move the head and the bed of René Jurack's tiny metal printer by hand", "covers": true},
 {"model": "dice-airbrush", "title": "DICE with an airbrush nozzle", "about": "The same printer with René's brass adapter and an airbrush nozzle", "covers": true},
 {"model": "tiny-m", "title": "Tiny-M V4", "about": "A small CoreXY printer to build yourself, 2021, move X, Y and Z by hand", "covers": true},
-{"model": "mkvs", "title": "UltiBots Mini Kossel V-Slot", "about": "UltiBots' small delta kit of 2014, move X, Y and Z by hand", "covers": true}
+{"model": "mkvs", "title": "UltiBots Mini Kossel V-Slot", "about": "UltiBots' small delta kit of 2014, move X, Y and Z by hand", "covers": true},
+{"model": "kossel-mini", "title": "Mini Kossel", "about": "Johann C. Rocholl's small delta of 2013, move X, Y and Z by hand", "covers": true}
 ],
 "guides": [
 {"build": "jubilee", "title": "Build the Jubilee", "about": "Sonya Vasquez' printer that changes its tools, version 2.2.2, in 220 steps, each with its parts", "card": "Put a Jubilee together step by step: 220 steps in 3D, each with the parts you need."},

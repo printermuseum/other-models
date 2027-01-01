@@ -1,0 +1,89 @@
+{
+  "kind": "recreation",
+  "title": "2013, by Johann Rocholl",
+  "maker": "Johann C. Rocholl",
+  "name": "Mini Kossel",
+  "source": "https://github.com/jcrocholl/kossel",
+  "commit": "83b80e560b434d5352b9de0fbc87174bd02c059c",
+  "licence": "GPL 3.0",
+  "files": [
+    "Orbitron_Medium.scad",
+    "card.scad",
+    "carriage.scad",
+    "carriage_recirculating.scad",
+    "configuration.scad",
+    "effector.scad",
+    "endstop.scad",
+    "extruder.scad",
+    "frame_extruder.scad",
+    "frame_motor.scad",
+    "frame_top.scad",
+    "glass_frame.scad",
+    "glass_tab.scad",
+    "hotend_fan.scad",
+    "logotype.scad",
+    "m5_internal.scad",
+    "microswitch.scad",
+    "nema17.scad",
+    "pg35l_extruder.scad",
+    "plate_1x.scad",
+    "plate_3x.scad",
+    "power_supply.scad",
+    "retractable.scad",
+    "spool.scad",
+    "switch_holder.scad",
+    "threads.scad",
+    "vertex.scad"
+  ],
+  "check": {
+    "on": "December assembly against the stock import, before display harness changes",
+    "unchanged_parts": 141,
+    "model_sha256": "76a2616e0b3a5e7866fdccdbd3057f96a44d8762e69d659ac38685a9921d7132",
+    "differences": [
+      {
+        "part": "Purchased components",
+        "what": "19 replacement bodies",
+        "evidence": "December assembly comparison"
+      },
+      {
+        "part": "Controller",
+        "what": "We chose RAMPS 1.4 on an Arduino Mega because the board in the album could not be identified. The clips and cable paths are estimates.",
+        "evidence": "Parts list and album 9003657896"
+      },
+      {
+        "part": "Harness",
+        "what": "One free sleeve span without the added sliding guide",
+        "evidence": "Album 9003661338"
+      },
+      {
+        "part": "Frame motor",
+        "what": "The largest measured corner deviation is 0.0501 mm.",
+        "evidence": "frame_motor.stl and the December two-way comparison"
+      },
+      {
+        "part": "Display motors",
+        "what": "The cases and shafts use the GPL motor dimensions.",
+        "evidence": "nema17.scad and configuration.scad"
+      }
+    ],
+    "stl_mm": {
+      "glass_frame.stl": 0.03,
+      "hotend_fan.stl": 0.0418,
+      "carriage_recirculating.stl": 0.031,
+      "frame_motor.stl": 0.0501,
+      "frame_top.stl": 0.0488,
+      "carriage.stl": 0.0313,
+      "effector.stl": 0.0311,
+      "endstop.stl": 0.0309,
+      "glass_tab.stl": 0.0364,
+      "retractable.stl": 0.0404,
+      "extruder.stl": 0.0495,
+      "power_supply.stl": 0.0298,
+      "switch_holder.stl": 0.0335,
+      "frame_extruder.stl": 0.0491
+    }
+  },
+  "notices": [
+    "Mini Kossel by Johann C. Rocholl, GPL 3.0. github.com/jcrocholl/kossel. RAMPS 1.4 by Johnny Russell."
+  ]
+}
