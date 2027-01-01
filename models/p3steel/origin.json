@@ -1,0 +1,235 @@
+{
+  "kind": "recreation",
+  "title": "2014, version 2.0 with LCD",
+  "maker": "Irobri",
+  "name": "P3Steel",
+  "source": "https://www.thingiverse.com/thing:157303",
+  "licence": "CC BY-NC for plates. See CREDITS.md for separate parts.",
+  "check": {
+    "on": "Packed model in millimeters against the 2.0 DXF and installed STLs. Both directions at vertices, edge midpoints and triangle centers. Limit 0.05 mm plus measured chord sag on round walls.",
+    "model_sha256": "3576207dd57917a23fde8745507aa00c3d44e08c3160eac4194ebf9f3b5e60b4",
+    "source_sha256": "b2ee3e515d4b9e3ec886f2b4b6e48f06cbfd6e7850b21533035b1fb297f117e1",
+    "unchanged_parts": 33,
+    "bought_parts_replaced": 0,
+    "surfaces": {
+      "Gantry": {
+        "file": "frame-v2-0--PRUSA_i3_steel_3mm_lasercut_2.0_irobri.dxf",
+        "mesh_sag_mm": 0.103903,
+        "to_model_mm": 0.102599,
+        "to_source_mm": 0.098228
+      },
+      "Left side": {
+        "file": "frame-v2-0--PRUSA_i3_steel_3mm_lasercut_2.0_irobri.dxf",
+        "mesh_sag_mm": 0.098957,
+        "to_model_mm": 0.09896,
+        "to_source_mm": 0.09893
+      },
+      "Right side": {
+        "file": "frame-v2-0--PRUSA_i3_steel_3mm_lasercut_2.0_irobri.dxf",
+        "mesh_sag_mm": 0.098959,
+        "to_model_mm": 0.098965,
+        "to_source_mm": 0.098935
+      },
+      "Front": {
+        "file": "frame-v2-0--PRUSA_i3_steel_3mm_lasercut_2.0_irobri.dxf",
+        "mesh_sag_mm": 0.052373,
+        "to_model_mm": 0.05011,
+        "to_source_mm": 0.045737
+      },
+      "Rear": {
+        "file": "frame-v2-0--PRUSA_i3_steel_3mm_lasercut_2.0_irobri.dxf",
+        "mesh_sag_mm": 0.052373,
+        "to_model_mm": 0.05011,
+        "to_source_mm": 0.045737
+      },
+      "Y motor plate": {
+        "file": "frame-v2-0--PRUSA_i3_steel_3mm_lasercut_2.0_irobri.dxf",
+        "mesh_sag_mm": 0.012986,
+        "to_model_mm": 0.011767,
+        "to_source_mm": 0.011425
+      },
+      "Left cap": {
+        "file": "frame-v2-0--PRUSA_i3_steel_3mm_lasercut_2.0_irobri.dxf",
+        "mesh_sag_mm": 0.021276,
+        "to_model_mm": 0.021228,
+        "to_source_mm": 0.020832
+      },
+      "Left Z base": {
+        "file": "frame-v2-0--PRUSA_i3_steel_3mm_lasercut_2.0_irobri.dxf",
+        "mesh_sag_mm": 0.014849,
+        "to_model_mm": 0.014811,
+        "to_source_mm": 0.014165
+      },
+      "Left fork": {
+        "file": "frame-v2-0--PRUSA_i3_steel_3mm_lasercut_2.0_irobri.dxf",
+        "mesh_sag_mm": 0.0,
+        "to_model_mm": 0.009785,
+        "to_source_mm": 0.009788
+      },
+      "Left web": {
+        "file": "frame-v2-0--PRUSA_i3_steel_3mm_lasercut_2.0_irobri.dxf",
+        "mesh_sag_mm": 0.02041,
+        "to_model_mm": 0.018135,
+        "to_source_mm": 0.017847
+      },
+      "Left gusset 1": {
+        "file": "frame-v2-0--PRUSA_i3_steel_3mm_lasercut_2.0_irobri.dxf",
+        "mesh_sag_mm": 0.013746,
+        "to_model_mm": 0.013253,
+        "to_source_mm": 0.01005
+      },
+      "Left gusset 2": {
+        "file": "frame-v2-0--PRUSA_i3_steel_3mm_lasercut_2.0_irobri.dxf",
+        "mesh_sag_mm": 0.013746,
+        "to_model_mm": 0.013253,
+        "to_source_mm": 0.01005
+      },
+      "Right cap": {
+        "file": "frame-v2-0--PRUSA_i3_steel_3mm_lasercut_2.0_irobri.dxf",
+        "mesh_sag_mm": 0.021276,
+        "to_model_mm": 0.021228,
+        "to_source_mm": 0.020832
+      },
+      "Right Z base": {
+        "file": "frame-v2-0--PRUSA_i3_steel_3mm_lasercut_2.0_irobri.dxf",
+        "mesh_sag_mm": 0.014849,
+        "to_model_mm": 0.014811,
+        "to_source_mm": 0.014165
+      },
+      "Right fork": {
+        "file": "frame-v2-0--PRUSA_i3_steel_3mm_lasercut_2.0_irobri.dxf",
+        "mesh_sag_mm": 0.0,
+        "to_model_mm": 0.009785,
+        "to_source_mm": 0.009788
+      },
+      "Right web": {
+        "file": "frame-v2-0--PRUSA_i3_steel_3mm_lasercut_2.0_irobri.dxf",
+        "mesh_sag_mm": 0.02041,
+        "to_model_mm": 0.018135,
+        "to_source_mm": 0.017847
+      },
+      "Right gusset 1": {
+        "file": "frame-v2-0--PRUSA_i3_steel_3mm_lasercut_2.0_irobri.dxf",
+        "mesh_sag_mm": 0.013746,
+        "to_model_mm": 0.013253,
+        "to_source_mm": 0.01005
+      },
+      "Right gusset 2": {
+        "file": "frame-v2-0--PRUSA_i3_steel_3mm_lasercut_2.0_irobri.dxf",
+        "mesh_sag_mm": 0.013746,
+        "to_model_mm": 0.013253,
+        "to_source_mm": 0.01005
+      },
+      "Bed carriage": {
+        "file": "frame-v2-0--PRUSA_i3_steel_3mm_lasercut_2.0_irobri.dxf",
+        "mesh_sag_mm": 0.053189,
+        "to_model_mm": 0.051919,
+        "to_source_mm": 0.047487
+      },
+      "Saddle 1": {
+        "file": "frame-v2-0--PRUSA_i3_steel_3mm_lasercut_2.0_irobri.dxf",
+        "mesh_sag_mm": 0.0,
+        "to_model_mm": 0.009616,
+        "to_source_mm": 0.009626
+      },
+      "Saddle 2": {
+        "file": "frame-v2-0--PRUSA_i3_steel_3mm_lasercut_2.0_irobri.dxf",
+        "mesh_sag_mm": 0.0,
+        "to_model_mm": 0.009616,
+        "to_source_mm": 0.009626
+      },
+      "Saddle 3": {
+        "file": "frame-v2-0--PRUSA_i3_steel_3mm_lasercut_2.0_irobri.dxf",
+        "mesh_sag_mm": 0.0,
+        "to_model_mm": 0.009616,
+        "to_source_mm": 0.009626
+      },
+      "Saddle 4": {
+        "file": "frame-v2-0--PRUSA_i3_steel_3mm_lasercut_2.0_irobri.dxf",
+        "mesh_sag_mm": 0.0,
+        "to_model_mm": 0.009616,
+        "to_source_mm": 0.009626
+      },
+      "Motor end": {
+        "file": "x-end-motor.stl",
+        "mesh_sag_mm": 0,
+        "to_model_mm": 8e-05,
+        "to_source_mm": 7.9e-05
+      },
+      "Idler end": {
+        "file": "x-end-idler.stl",
+        "mesh_sag_mm": 0,
+        "to_model_mm": 0.000246,
+        "to_source_mm": 0.000123
+      },
+      "X carriage": {
+        "file": "x-carriage.stl",
+        "mesh_sag_mm": 0,
+        "to_model_mm": 4e-06,
+        "to_source_mm": 2e-06
+      },
+      "Extruder block": {
+        "file": "body-jhead-24-trimmed.stl",
+        "mesh_sag_mm": 0,
+        "to_model_mm": 4.2e-05,
+        "to_source_mm": 3e-06
+      },
+      "Pressure lever": {
+        "file": "guidler.stl",
+        "mesh_sag_mm": 0,
+        "to_model_mm": 2e-06,
+        "to_source_mm": 2e-06
+      },
+      "Drive gear": {
+        "file": "wade-big.stl",
+        "mesh_sag_mm": 0,
+        "to_model_mm": 2e-06,
+        "to_source_mm": 2e-06
+      },
+      "Pinion": {
+        "file": "wade-small.stl",
+        "mesh_sag_mm": 0,
+        "to_model_mm": 0.0,
+        "to_source_mm": 0.0
+      },
+      "Belt guide 1": {
+        "file": "belt-guide.stl",
+        "mesh_sag_mm": 0,
+        "to_model_mm": 0.0,
+        "to_source_mm": 0.0
+      },
+      "Belt guide 2": {
+        "file": "belt-guide.stl",
+        "mesh_sag_mm": 0,
+        "to_model_mm": 0.0,
+        "to_source_mm": 0.0
+      },
+      "Bearing washer": {
+        "file": "bearing-washer.stl",
+        "mesh_sag_mm": 0,
+        "to_model_mm": 0.0,
+        "to_source_mm": 0.0
+      }
+    },
+    "differences": [
+      {
+        "part": "Extruder block",
+        "what": "Installed body-jhead-24-trimmed.stl without the breakaway hinge support and 0.2 mm bearing skin.",
+        "evidence": "maker-file",
+        "source": "xoan-gregs-wade-i3/gregs-wade-v5-trimmed.scad and stl/body-jhead-24-trimmed.stl"
+      }
+    ]
+  },
+  "files": {
+    "frame-v2-0--PRUSA_i3_steel_3mm_lasercut_2.0_irobri.dxf": "400ef19637a41e095fb91fbfc6fc18ef1e0124789f258129db87f0406cc9d15c",
+    "x-end-motor.stl": "d29fd16527cdbe21896d938458d31c4854f030040d00c67ad7b2c92b121e3750",
+    "x-end-idler.stl": "6dd8e4bdd0bc8a107a8e345287ac0e47d1e6172197ce5f382d6027f5bd1c2e6e",
+    "x-carriage.stl": "3971b7c27a1e1aacd97f4e6914405ca53bb320e7dc03b0d3439f3fa366127431",
+    "body-jhead-24-trimmed.stl": "2fa8aa71137937fb1d61d8df52d7b2885091a905370e13ebe299e910502f137b",
+    "guidler.stl": "17069a2a8891f95eecf36c13506ecec15b8c7b210033dc0d41d3c073180f1eb6",
+    "wade-big.stl": "799f9c3099a38b3e545ccbc3b8530b3df0796d7a87b27882097b05516f8b8edb",
+    "wade-small.stl": "86b8d8d275a9c1c12c06ec6fd582f8151338efee5f9a04bdde362ecc81d7a9f4",
+    "belt-guide.stl": "13a7f7afab4b2b5d24079dd743336501d4fe0e268f7ade68a2438feeb5bf2ccf",
+    "bearing-washer.stl": "4094643ec7c63353978557d3c0b66b6104a1e1c864179e742faf47021751c4e0"
+  }
+}

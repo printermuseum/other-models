@@ -7,7 +7,12 @@
  "source": "https://github.com/printermuseum/other-models",
  "museum": "https://printermuseum.xyz/",
  "card": "card.jpg",
- "card_models": ["jubilee", "dice", "tiny-m", "kossel-mini"]
+ "card_models": [
+  "jubilee",
+  "dice",
+  "tiny-m",
+  "kossel-mini"
+ ]
 },
 "simulations": [
 {"sim": "dice-benchy", "title": "3DBenchy on DICE", "printer": "DICE by René Jurack", "firmware": "René Jurack's own Smoothieware", "board": "a Cohesion3D Mini", "length": "57 min print", "card_at": 2500, "covers": true, "by": "Creative Tools and NTI Group"},
@@ -19,7 +24,8 @@
 {"model": "dice-airbrush", "title": "DICE with an airbrush nozzle", "about": "The same printer with René's brass adapter and an airbrush nozzle", "covers": true},
 {"model": "tiny-m", "title": "Tiny-M V4", "about": "A small CoreXY printer to build yourself, 2021, move X, Y and Z by hand", "covers": true},
 {"model": "mkvs", "title": "UltiBots Mini Kossel V-Slot", "about": "UltiBots' small delta kit of 2014, move X, Y and Z by hand", "covers": true},
-{"model": "kossel-mini", "title": "Mini Kossel", "about": "Johann C. Rocholl's small delta of 2013, move X, Y and Z by hand", "covers": true}
+{"model": "kossel-mini", "title": "Mini Kossel", "about": "Johann C. Rocholl's small delta of 2013, move X, Y and Z by hand", "covers": true},
+{"model": "p3steel", "title": "P3Steel 2.0", "about": "Irobri's Prusa i3 with a frame of 3 mm sheet steel, move X, Y and Z by hand"}
 ],
 "guides": [
 {"build": "jubilee", "title": "Build the Jubilee", "about": "Sonya Vasquez' printer that changes its tools, version 2.2.2, in 220 steps, each with its parts", "card": "Put a Jubilee together step by step: 220 steps in 3D, each with the parts you need."},
@@ -27,6 +33,7 @@
 {"build": "tiny-m", "title": "Build the Tiny-M V4", "about": "A small CoreXY printer to build yourself, 2021 in 110 steps, each with its parts", "card": "Put a Tiny-M V4 by gsl12 together step by step: 110 steps in 3D, each with the parts you need."},
 {"build": "mkvs", "title": "Build the UltiBots Mini Kossel V-Slot", "about": "UltiBots' small delta kit of 2014 in 110 steps, each with its parts", "card": "Put a UltiBots Mini Kossel V-Slot by UltiBots together step by step: 110 steps in 3D, each with the parts you need."},
 {"build": "engravinator", "title": "Build the Engravinator", "about": "A small laser engraver from printer parts, by Maniacal Labs: 127 steps", "card": "Build Maniacal Labs' laser engraver step by step: 127 steps in 3D, each with the parts you need and the maker's own photo."},
-{"build": "kossel-mini", "title": "Build the Mini Kossel", "about": "Johann C. Rocholl's small delta of 2013 in 82 steps, each with its parts", "card": "Put a Mini Kossel together step by step: 82 steps in 3D, each with the parts you need."}
+{"build": "kossel-mini", "title": "Build the Mini Kossel", "about": "Johann C. Rocholl's small delta of 2013 in 82 steps, each with its parts", "card": "Put a Mini Kossel together step by step: 82 steps in 3D, each with the parts you need."},
+{"build": "p3steel", "title": "Build the P3Steel 2.0", "about": "The sheet-steel Prusa i3 from the first plate to the last plug in 140 steps, each with its parts", "card": "Put a P3Steel 2.0 together step by step: 140 steps in 3D, each with the parts you need."}
 ]
 }
