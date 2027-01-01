@@ -1,0 +1,39 @@
+# Other makers in 3D
+
+Printers by single designers and small makers in their own CAD, in the browser: **https://printermuseum.github.io/other-models/**
+
+![Jubilee](models/jubilee/card.jpg)
+
+| Printer | Move it | Build it | Watch it print |
+|---|---|---|---|
+| Jubilee | [model](https://printermuseum.github.io/other-models/models/jubilee/) | [guide](https://printermuseum.github.io/other-models/guides/jubilee/) |  |
+| DICE | [model](https://printermuseum.github.io/other-models/models/dice/) | [guide](https://printermuseum.github.io/other-models/guides/dice/) | [3DBenchy on DICE](https://printermuseum.github.io/other-models/sims/dice-benchy/) |
+| DICE with an airbrush nozzle | [model](https://printermuseum.github.io/other-models/models/dice-airbrush/) |  | [Half-size 3DBenchy on DICE with an airbrush nozzle](https://printermuseum.github.io/other-models/sims/dice-airbrush-half-benchy/) |
+| Tiny-M V4 | [model](https://printermuseum.github.io/other-models/models/tiny-m/) | [guide](https://printermuseum.github.io/other-models/guides/tiny-m/) |  |
+| UltiBots Mini Kossel V-Slot | [model](https://printermuseum.github.io/other-models/models/mkvs/) | [guide](https://printermuseum.github.io/other-models/guides/mkvs/) |  |
+| The Engravinator, a laser engraver | | [guide](https://printermuseum.github.io/other-models/guides/engravinator/) | |
+
+The history, the specifications and the original files are in the [Printer Museum Archives](https://printermuseum.xyz/). The pages load the museum's shared [viewer](https://github.com/printermuseum/viewer).
+
+## Licences
+
+Each printer keeps the licence of its design. Please credit its makers.
+
+| What | Licence |
+|---|---|
+| `models/jubilee` (also the build guide) | [Jubilee](https://github.com/machineagency/jubilee) 2.2.2 by Sonya Vasquez, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), changed: joints, belts, wiring, bought parts and the guide added. Its Duet boards by Duet3D, CERN OHL 1.2; board sources: `models/jubilee/Jubilee-board-source.zip`. Credits: `models/jubilee/CREDITS.md` |
+| `models/dice`, `models/dice-airbrush` | DICE by René Jurack, [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/), changed: joints, screws and wiring added. Non-commercial use only. V6 and Titan by E3D. Cohesion3D Mini designed by Ray Kholodovsky, Cohesion3D, CC BY-SA 4.0 |
+| `models/tiny-m` (also the build guide) | The [Tiny-M](https://github.com/printermuseum/Tiny-M) V4 by gsl12 and contributors, GPL 3.0. Joints, wiring, fitted hardware and the guide are ours, also GPL 3.0. Credits: `models/tiny-m/CREDITS.md` |
+| `models/mkvs` (also the build guide) | UltiBots' print files of the [Mini Kossel V-Slot](https://github.com/printermuseum/MKVS), after the Mini Kossel by Johann C. Rocholl. **No licence statement found.** Mechanism, wiring, hardware and the guide are ours. Credits: `models/mkvs/CREDITS.md` |
+| `models/engravinator` (the build guide) | [The Engravinator](https://github.com/ManiacalLabs/Engravinator) by Maniacal Labs (Adam Haile, Patrick Connelly), [CERN OHL 1.2](https://ohwr.org/cern_ohl_v_1_2.txt), changed: put together in CAD with screws, wiring and electronics added. Photos by Maniacal Labs from their [build guide](https://github.com/ManiacalLabs/Engravinator.com), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); the steps are written after that guide and carry the same licence |
+| 3DBenchy | public domain, by Creative Tools and NTI Group |
+
+`origin.json` in each model's folder says what was compared with the maker's files, and what differs and why. The designers have no part in this project.
+
+## Add or correct something
+
+How the files work: [ADDING.md](https://github.com/printermuseum/viewer/blob/main/ADDING.md) in the viewer's repo. Something wrong? [Open an issue](https://github.com/printermuseum/archives/issues) at the museum.
+
+## Who decides
+
+The account @raykholo maintains this project and decides what goes in. See [MAINTAINERS.md](MAINTAINERS.md).

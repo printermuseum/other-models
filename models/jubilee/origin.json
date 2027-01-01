@@ -1,0 +1,55 @@
+{
+  "kind": "recreation",
+  "name": "Jubilee 2.2.2",
+  "maker": "Sonya Vasquez",
+  "title": "Recreation of Jubilee 2.2.2 by Sonya Vasquez",
+  "source": "https://github.com/machineagency/jubilee",
+  "licence": "CC BY 4.0, Duet boards CERN OHL 1.2 (see CREDITS.md)",
+  "files": [
+    "Duet2.kicad_pcb (1.06)",
+    "Duex5 (0.11)",
+    "EthernetModule.kicad_pcb (1.05)",
+    "frame/cads/STEP/jubilee.STEP",
+    "frame/cads/jubilee_bill_of_materials.xlsx",
+    "47mm_parking_post.STEP",
+    "orbiter_tool_v2.STEP",
+    "passive_pen_tool_assembly.STEP",
+    "duet2_frame_wiring.png"
+  ],
+  "check": {
+    "on": "2027-01-01",
+    "model_sha256": "016b943b293c76c72afcfd10d44b8b689daf0f258bfb73e31dac369dd3dfbb63",
+    "source_sha256": "fdb9870fe0db7fa49cc5fac42403f9dd51522a7dda4d9b46df67362157a014ee",
+    "design_sha256": "fa26162408d383db463f3f1aeaea5a586a41c3744a300a3a9aa1733b152ad4bf",
+    "parts_compared_with_design": 165,
+    "unchanged_parts": 125,
+    "bought_parts_replaced": 684,
+    "differences": [
+      {
+        "part": "Frame",
+        "what": "Eight extra inside brackets, native fasteners and cosmetic threads.",
+        "evidence": "Lower frame guide and stock assembly"
+      },
+      {
+        "part": "Motion",
+        "what": "CoreXY belts, three lift drives and the lock shown at the extruder angle.",
+        "evidence": "CoreXY and lock assembly guides"
+      },
+      {
+        "part": "Tools",
+        "what": "One loaded extruder and two parked pens. Original representations of purchased parts.",
+        "evidence": "Baby Bullet, pen and parking assemblies"
+      },
+      {
+        "part": "Electronics",
+        "what": "Duet 2 Ethernet 1.06, DueX5 0.11, replacement back print and inferred wire paths. Tie locations and service length are estimates.",
+        "evidence": "Duet3D layouts under CERN OHL 1.2 and Jubilee wiring sheet"
+      },
+      {
+        "part": "Lift harness",
+        "what": "J5 front left, J9 front right, J12 rear. Estimated folds under the base.",
+        "evidence": "Jubilee Z Motor Layout Top View"
+      }
+    ]
+  }
+}
