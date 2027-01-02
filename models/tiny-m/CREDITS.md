@@ -6,7 +6,7 @@ Tiny-M by **gsl12**, with Ocho Camino, cookieSN, Kavya Gokul, KlausHans, AgentL3
 
 ## Part index
 
-CREDITS.csv in the source lists every TM number and product from CAD/Tiny-M_V4_29_march_2021.step, including unused options. The assembly credits above and GPL-3.0 apply to each entry as supplied in that file. measurements.csv identifies each retained, moved, substituted and omitted solid. Individual CAD artists are not identified. Supplier names identify products. No separate manufacturer files, artwork or supplier licences were used.
+CREDITS.csv in the source lists every TM number and product from CAD/Tiny-M_V4_29_march_2021.step, including unused options. The assembly credits above and GPL-3.0 apply to each entry as supplied in that file. measurements.csv identifies each retained, moved, substituted and omitted solid. Individual CAD artists are not identified. Supplier names identify products. No separate manufacturer files, artwork or supplier licenses were used.
 
 - TM010 is the Cheetah V11 board identified with FYSETC by the Tiny-M hardware list. TM041 is the Raspberry Pi assembly. TM250–252 are the FYSETC Mini 12864 display and controls. Their sole geometry source is the March assembly. No board layout or firmware is bundled.
 - Text integral to the maker parts comes from that same file. No separate logo asset is used. The original study's drive monogram was drawn locally and omitted here. The V0.035 plate, illuminated dial and screen characters are original geometry. There is no endorsement by the manufacturers.

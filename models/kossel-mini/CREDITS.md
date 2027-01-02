@@ -2,7 +2,7 @@
 
 2013, by Johann Rocholl
 
-Johann C. Rocholl designed the [Mini Kossel](https://github.com/jcrocholl/kossel). This reconstruction adapts the printed parts and logotype from [83b80e560b434d5352b9de0fbc87174bd02c059c](https://github.com/jcrocholl/kossel/tree/83b80e560b434d5352b9de0fbc87174bd02c059c) under GNU GPL 3.0. The [source archive](https://github.com/printermuseum/other-models/releases/download/kossel-mini/kossel-mini-source.zip) contains the licence, original files, editable assembly and display scripts. Changes include assembled parts, purchased hardware, wiring and motion. The original Orbitron Medium file credits polymaker’s More Fontz.
+Johann C. Rocholl designed the [Mini Kossel](https://github.com/jcrocholl/kossel). This reconstruction adapts the printed parts and logotype from [83b80e560b434d5352b9de0fbc87174bd02c059c](https://github.com/jcrocholl/kossel/tree/83b80e560b434d5352b9de0fbc87174bd02c059c) under GNU GPL 3.0. The [source archive](https://github.com/printermuseum/other-models/releases/download/kossel-mini/kossel-mini-source.zip) contains the license, original files, editable assembly and display scripts. Changes include assembled parts, purchased hardware, wiring and motion. The original Orbitron Medium file credits polymaker’s More Fontz.
 
 We chose RAMPS 1.4 on an Arduino Mega because the album board could not be identified.
 
@@ -13,7 +13,7 @@ We chose RAMPS 1.4 on an Arduino Mega because the album board could not be ident
 * The shield clips are estimated from the board stack and rail.
 * The sleeve anchor is estimated from the breakout position.
 
-The page and card pictures are new renders of this reconstruction. No album images, manufacturer photography or separate logo artwork are included. The viewer uses Three.js under its included MIT licence.
+The page and card pictures are new renders of this reconstruction. No album images, manufacturer photography or separate logo artwork are included. The viewer uses Three.js under its included MIT license.
 
 ## Assembly guide
 

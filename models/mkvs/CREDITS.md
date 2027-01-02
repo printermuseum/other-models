@@ -2,13 +2,13 @@
 
 ## Model identification
 
-UltiBots is the kit maker identified by the Mini Kossel V-Slot printed part set and product descriptions. Johann C. Rocholl designed the related Mini Kossel. For the MKVS print files and integral lettering, **no licence statement found**. Their inclusion does not grant reuse rights or imply endorsement.
+UltiBots is the kit maker identified by the Mini Kossel V-Slot printed part set and product descriptions. Johann C. Rocholl designed the related Mini Kossel. For the MKVS print files and integral lettering, **no license statement found**. Their inclusion does not grant reuse rights or imply endorsement.
 
-Printer Museum reconstructed the mechanism, placements, motion, harness, appearances and assembly sequence. The 2014 account is incomplete. The guide is an independent visual study. Physical fit and electrical connections are unverified. No licence for the complete collection is asserted.
+Printer Museum reconstructed the mechanism, placements, motion, harness, appearances and assembly sequence. The 2014 account is incomplete. The guide is an independent visual study. Physical fit and electrical connections are unverified. No license for the complete collection is asserted.
 
 ## Print files and marks
 
-Source collection [MKVS](https://github.com/printermuseum/MKVS), attributed to UltiBots. Individual designers are unidentified. The following are the installed designs from the May 27 kit, with the stop button from the alternative archive. The same attribution and absence of a licence statement apply to every row. The installation omits breakaway material. The detailed measurement register is in origin.json.
+Source collection [MKVS](https://github.com/printermuseum/MKVS), attributed to UltiBots. Individual designers are unidentified. The following are the installed designs from the May 27 kit, with the stop button from the alternative archive. The same attribution and absence of a license statement apply to every row. The installation omits breakaway material. The detailed measurement register is in origin.json.
 
 | Part | Source file |
 |---|---|
@@ -37,10 +37,10 @@ The lettering on both wings of the motor and idler corners follows the recesses 
 
 ## Boards and purchased components
 
-| Item and author | Source, treatment and licence |
+| Item and author | Source, treatment and license |
 |---|---|
 | Arduino Mega 2560 Rev3, Arduino | [Arduino A000067](https://docs.arduino.cc/resources/schematics/A000067-schematics.pdf), page 3, as identified by the supplied Arduino library README. The Taurino proxy adapts the board, headers, processor, USB details and legends. Arduino-derived geometry remains [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). |
-| RAMPS 1.4, Johnny Russell and contributors | Supplied RAMPS board layout, component manifest and STEP exports. White finish, reconstructed headers and contacts, copper and legends. The supplied RAMPS 1.4 notice identifies GPL without specifying its version. The individual standard package authors and complete redistribution terms are unconfirmed. No separate licence grant is asserted. |
+| RAMPS 1.4, Johnny Russell and contributors | Supplied RAMPS board layout, component manifest and STEP exports. White finish, reconstructed headers and contacts, copper and legends. The supplied RAMPS 1.4 notice identifies GPL without specifying its version. The individual standard package authors and complete redistribution terms are unconfirmed. No separate license grant is asserted. |
 | A4988 StepStick carriers | Printer Museum mechanical drawings from the supplied carrier photograph and socket spacing. Allegro chip designation. Board designer and photo author unknown. No original artwork included. |
 | Ultipanel character display and control board | Printer Museum approximation of the RepRapDiscount style controller named by UltiBots, including encoder and printed legends. Original layout and board author unverified. |
 | Wei Hao 12 V 29 A supply and converter board | Printer Museum illustration based on the exterior. The internal components, buses and terminal details are estimates. No vendor layout supplied. |
@@ -53,7 +53,7 @@ The lettering on both wings of the motor and idler corners follows the recesses 
 | Frame and motion hardware | Printer Museum reconstructions of GT2 belts and returns, Traxxas 5347 rod ends, Goodwinds tubes, balls, spacers, slot nuts, metric fasteners, switches and spool hardware. Sizes from UltiBots kit listings and assembly observations. |
 | Bed, supply hardware and harness | Printer Museum drawings of Borofloat glass, Kapton heater, shims, power entry, plugs, terminals, leads, ribbon, braid, ties and reel. Based on kit dimensions and visual estimates. |
 
-The share-alike notices apply to the respective adaptations. See the included CC BY-SA 3.0 text. No other supplier files are offered for download. This site uses the Printer Museum simulation and guide viewer and Three.js by the Three.js authors under the included MIT licence. Parts pictures are generated from the model in the browser. No reference photograph, manual, copied guide prose or separate brand graphic is included.
+The share-alike notices apply to the respective adaptations. See the included CC BY-SA 3.0 text. No other supplier files are offered for download. This site uses the Printer Museum simulation and guide viewer and Three.js by the Three.js authors under the included MIT license. Parts pictures are generated from the model in the browser. No reference photograph, manual, copied guide prose or separate brand graphic is included.
 
 ## Reference pictures and drawings, not distributed
 
