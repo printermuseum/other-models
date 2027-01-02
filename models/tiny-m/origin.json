@@ -353,10 +353,15 @@
     "part": "Public",
     "what": "Public edition omits the estimated drive emblem.",
     "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Bed chain and reel",
+    "what": "Estimated flanged pivots, tapered links, end brackets and hanging spindle.",
+    "evidence": "V4 photo and published rail and reel dimensions. See guesses.csv."
    }
   ],
-  "model_sha256": "92ea40a0c823dda739e440dbcd2b8b3f08d5357e58286d6bb0c4a82f87428228",
-  "on": "2026-12-31"
+  "model_sha256": "7c99b51c893fa5c1b3f34a19f367089138e68206ac075f509799504986039adb",
+  "on": "2027-01-01"
  },
  "kind": "recreation",
  "name": "Tiny-M V4",

@@ -15,3 +15,7 @@ CREDITS.csv in the source lists every TM number and product from CAD/Tiny-M_V4_2
 - The retired draft parts list is credited to cookieSN by the museum record. No spreadsheet, manual, maker prose or photo is included here.
 
 The shared 2026-12-31 viewer and guide player are supplied by the printer simulations project. Three.js and the controls and environment modules are by the three.js authors, 2010–2026, under MIT. See view/lib/LICENSE-three.
+
+## Bed chain and reel
+
+We redrew the seats and pivots of the bed's cable chain and added the arm that carries the reel. They are estimates, GPL 3.0 like the printer.
