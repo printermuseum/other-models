@@ -1,0 +1,214 @@
+{
+ "kind": "recreation",
+ "title": "2014, Revision C",
+ "name": "QU-BD Two Up",
+ "maker": "QU-BD / Q3D",
+ "licence": "No named license for the machine. See credits.",
+ "check": {
+  "model_sha256": "bb13edc6dff62a7334a4325ef714033e9e907f2ed1d346511da2a327e973b694",
+  "differences": [
+   {
+    "part": "K",
+    "what": "NULL r2 retains the solid cap above both mounting tabs.",
+    "evidence": "The combined drawing also omits the slots. Revision C lists r3."
+   },
+   {
+    "part": "EE",
+    "what": "Installed loop exceeds the listed 300 mm.",
+    "evidence": "Pulley centers are over 252 mm apart."
+   },
+   {
+    "part": "LL",
+    "what": "Guard dimensions follow the available r1 drawing.",
+    "evidence": "Revision C lists r2."
+   },
+   {
+    "part": "M and N",
+    "what": "Estimated outlines.",
+    "evidence": "Hole patterns and assembly views."
+   }
+  ],
+  "volumes_mm3": {
+   "Base": {
+    "drawing": "mainplate-2u-r8",
+    "expected": 133640.13729072243,
+    "mesh": 133643.91126877538,
+    "delta": 3.773978052951861
+   },
+   "Front wall": {
+    "drawing": "Front B",
+    "expected": 69520.77429791665,
+    "mesh": 69520.77559187052,
+    "delta": 0.0012939538719365373
+   },
+   "Rear wall": {
+    "drawing": "Rear B",
+    "expected": 69520.7743717549,
+    "mesh": 69520.77568939324,
+    "delta": 0.0013176383363315836
+   },
+   "Left cap": {
+    "drawing": "z-topplate-r2",
+    "expected": 25263.867621072302,
+    "mesh": 25283.832677562503,
+    "delta": 19.965056490200368
+   },
+   "Right cap": {
+    "drawing": "z-topplate-null-r2",
+    "expected": 28886.94356305684,
+    "mesh": 28888.750826494383,
+    "delta": 1.807263437542133
+   },
+   "Handle": {
+    "drawing": "handle-2u-r1",
+    "expected": 100229.42599014785,
+    "mesh": 100233.01746375603,
+    "delta": 3.5914736081758747
+   },
+   "Y mount 1": {
+    "drawing": "y-motormount-null-r1",
+    "expected": 19433.000250000012,
+    "mesh": 19433.001196151745,
+    "delta": 0.0009461517329327762
+   },
+   "Y mount 2": {
+    "drawing": "y-motormount-null-r1",
+    "expected": 19433.000250000012,
+    "mesh": 19433.00119615176,
+    "delta": 0.0009461517474846914
+   },
+   "Y mount 3": {
+    "drawing": "y-motormount-r2",
+    "expected": 16389.47484347012,
+    "mesh": 16412.21138557478,
+    "delta": 22.736542104659748
+   },
+   "Y mount 4": {
+    "drawing": "y-motormount-null-r1",
+    "expected": 19433.000250000012,
+    "mesh": 19433.00119615191,
+    "delta": 0.0009461518966418225
+   },
+   "Bed carriage": {
+    "drawing": "ymain-2u-r7",
+    "expected": 126518.847050626,
+    "mesh": 126530.12228286697,
+    "delta": 11.275232240965124
+   },
+   "Platform": {
+    "drawing": "buildplatform-2u-r4",
+    "expected": 322791.861025313,
+    "mesh": 322797.50539701735,
+    "delta": 5.644371704373043
+   },
+   "Gantry": {
+    "drawing": "xzmain-2u-r15",
+    "expected": 75253.67963943219,
+    "mesh": 75260.4489785289,
+    "delta": 6.769339096717886
+   },
+   "Crossbar": {
+    "drawing": "xztopplate-2u-r11",
+    "expected": 45394.95626398194,
+    "mesh": 45400.563471805726,
+    "delta": 5.607207823784847
+   },
+   "Brace 1": {
+    "drawing": "xzsidebrace-r3",
+    "expected": 6731.209431897672,
+    "mesh": 6731.209098615971,
+    "delta": -0.0003332817013870226
+   },
+   "Brace 2": {
+    "drawing": "xzsidebrace-r3",
+    "expected": 6731.209431897672,
+    "mesh": 6731.209098616131,
+    "delta": -0.0003332815413159551
+   },
+   "Motor bridge": {
+    "drawing": "yzrearbrace-2u-r18",
+    "expected": 59452.69516574276,
+    "mesh": 59473.14241657463,
+    "delta": 20.44725083186495
+   },
+   "Carriage": {
+    "drawing": "yextrudermount-r5",
+    "expected": 13911.366346173267,
+    "mesh": 13919.188081706889,
+    "delta": 7.821735533621904
+   },
+   "Extruder back": {
+    "drawing": "basic04-r3",
+    "expected": 7018.395931885879,
+    "mesh": 7032.034575763236,
+    "delta": 13.638643877357026
+   },
+   "Extruder front": {
+    "drawing": "basic01-r3",
+    "expected": 5759.891288446714,
+    "mesh": 5765.469794174487,
+    "delta": 5.578505727773518
+   },
+   "Hot end mount": {
+    "drawing": "basichem-r3",
+    "expected": 9177.481786775577,
+    "mesh": 9186.621176141374,
+    "delta": 9.139389365796887
+   },
+   "Feed spacer 1": {
+    "drawing": "basic02-r1",
+    "expected": 1861.8271363865406,
+    "mesh": 1863.8975201766002,
+    "delta": 2.0703837900596227
+   },
+   "Feed spacer 2": {
+    "drawing": "basic02-r1",
+    "expected": 1861.8271363865406,
+    "mesh": 1863.8975201765465,
+    "delta": 2.0703837900059625
+   },
+   "Feed spacer 3": {
+    "drawing": "basic02-r1",
+    "expected": 1861.8271363865406,
+    "mesh": 1863.8975201766466,
+    "delta": 2.070383790106007
+   },
+   "Backing": {
+    "drawing": "yextrudermount-top-r4",
+    "expected": 15925.197719773343,
+    "mesh": 15933.537071540533,
+    "delta": 8.339351767190237
+   },
+   "Lever 1": {
+    "drawing": "basiclev-r1",
+    "expected": 2155.051560018715,
+    "mesh": 2158.7142482239465,
+    "delta": 3.6626882052314613
+   },
+   "Lever 2": {
+    "drawing": "basiclev-thread-r2",
+    "expected": 2182.367195178502,
+    "mesh": 2185.8536154274134,
+    "delta": 3.4864202489115996
+   },
+   "Lever cap": {
+    "drawing": "basiclevcap-r2",
+    "expected": 1054.2722851668495,
+    "mesh": 1054.2723222740774,
+    "delta": 3.710722785399412e-05
+   },
+   "Pivot spacer": {
+    "drawing": "basicspacer-r1",
+    "expected": 531.1030454656523,
+    "mesh": 532.1382448600627,
+    "delta": 1.0351993944104834
+   },
+   "Carrier": {
+    "drawing": "ebottom-r5",
+    "expected": 200079.02701019865,
+    "mesh": 200088.112340383,
+    "delta": 9.085330184345366
+   }
+  }
+ }
+}
