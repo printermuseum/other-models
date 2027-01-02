@@ -7,8 +7,8 @@
   "licence": "CC BY-NC for plates. See CREDITS.md for separate parts.",
   "check": {
     "on": "Packed model in millimeters against the 2.0 DXF and installed STLs. Both directions at vertices, edge midpoints and triangle centers. Limit 0.05 mm plus measured chord sag on round walls.",
-    "model_sha256": "3576207dd57917a23fde8745507aa00c3d44e08c3160eac4194ebf9f3b5e60b4",
-    "source_sha256": "b2ee3e515d4b9e3ec886f2b4b6e48f06cbfd6e7850b21533035b1fb297f117e1",
+    "model_sha256": "b0c4dd4a94dc80b1d68918d8ed5120175b5ad01b860105369521e9c7685cfb45",
+    "source_sha256": "6dc1ab82ca10a114a89c489235314796d59bccf4ff7ebbac80e604ad8f1bf904",
     "unchanged_parts": 33,
     "bought_parts_replaced": 0,
     "surfaces": {

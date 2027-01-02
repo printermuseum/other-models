@@ -18,3 +18,5 @@ One file shows these sets side by side. Each part is named. Each set has its own
 | assembly-CC-BY-SA | Printer Museum, our placements, motion, fasteners, bearing sections, shafts, belts, MK2B bed, hot end, fan arms, loom, adapter, display hardware, status dots and rendered thumbnail. No additional logos or photographs. | CC BY-SA 4.0 as above for our work. The thumbnail also depicts the noncommercial plates. |
 
 Printer Museum drew the replacement clips and both harnesses. The assembly text and timeline are by Printer Museum, CC BY-SA 4.0. The stock model retains the separate part licenses above. The guide scripts adapt the supplied Ender-3 example under GPL 3. The viewer retains its distribution notices. The P3Steel assembly booklet informed the sequence. No booklet pages or maker photographs are included.
+
+The stand under the Z switch is our estimate: no drawing or photo of that spot was found. CC BY-SA 4.0.
