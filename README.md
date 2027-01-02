@@ -14,8 +14,9 @@ Printers by single designers and small makers in their own CAD, in the browser: 
 | The Engravinator, a laser engraver | | [guide](https://printermuseum.github.io/other-models/guides/engravinator/) | |
 | Mini Kossel | [model](https://printermuseum.github.io/other-models/models/kossel-mini/) | [guide](https://printermuseum.github.io/other-models/guides/kossel-mini/) |  |
 | P3Steel 2.0 | [model](https://printermuseum.github.io/other-models/models/p3steel/) | [guide](https://printermuseum.github.io/other-models/guides/p3steel/) |  |
-| QU-BD One Up | [model](https://printermuseum.github.io/other-models/models/qubd-one-up/) |  |  |
+| QU-BD One Up | [model](https://printermuseum.github.io/other-models/models/qubd-one-up/) | [guide](https://printermuseum.github.io/other-models/guides/qubd-one-up/) |  |
 | QU-BD Two Up | [model](https://printermuseum.github.io/other-models/models/qubd-two-up/) | [guide](https://printermuseum.github.io/other-models/guides/qubd-two-up/) |  |
+| MakerMex MM1 | [model](https://printermuseum.github.io/other-models/models/makermex-mm1/) | [guide](https://printermuseum.github.io/other-models/guides/makermex-mm1/) |  |
 
 The history, the specifications and the original files are in the [Printer Museum Archives](https://printermuseum.xyz/). The pages load the museum's shared [viewer](https://github.com/printermuseum/viewer).
 
@@ -33,8 +34,9 @@ Each printer keeps the licence of its design. Please credit its makers.
 | 3DBenchy | public domain, by Creative Tools and NTI Group |
 | `models/kossel-mini` (also the build guide) | Johann C. Rocholl's [Mini Kossel](https://github.com/jcrocholl/kossel), GPL 3.0. Boards: RAMPS 1.4 by Johnny Russell, GPL; Arduino Mega by Arduino, CC BY-SA 4.0. Joints, wiring and fitted hardware are ours, also GPL 3.0. [Editable source](https://github.com/printermuseum/other-models/releases/tag/kossel-mini), credits: `models/kossel-mini/CREDITS.md` |
 | `models/p3steel` (also the build guide) | Steel plates: [P3Steel](https://www.thingiverse.com/thing:157303) by Irobri, [CC BY-NC](https://creativecommons.org/licenses/by-nc/4.0/). **Non-commercial use only.** Printed parts by Josef Prusa, xoan, Jonas Kuehling, Greg Frost and Wade Bortz, and RAMPS 1.4 by Johnny Russell, GPL 3.0. Display by Gigahawk, GPL 2.0. Our joints, wiring, hardware and the guide: CC BY-SA 4.0. Source: `models/p3steel/source.zip`. Credits: `models/p3steel/CREDITS.md` |
-| `models/qubd-one-up` | [QU-BD One Up](https://printermuseum.xyz/qu-bd/one-up/), Revision C of 2014: QU-BD's own drawings, no named licence; QU-BD calls its designs open source and allows commercial use (RAMPS manual, page 3). Board: Printrboard Rev D by Printrbot, CC BY-SA 3.0. Joints, belts, wiring and bought parts are ours, CC BY-SA 4.0. Credits: `models/qubd-one-up/CREDITS.md` |
+| `models/qubd-one-up` (also the build guide) | [QU-BD One Up](https://printermuseum.xyz/qu-bd/one-up/), Revision C of 2014: QU-BD's own drawings, no named licence; QU-BD calls its designs open source and allows commercial use (RAMPS manual, page 3). Board: Printrboard Rev D by Printrbot, CC BY-SA 3.0. Joints, belts, wiring and bought parts are ours, CC BY-SA 4.0. Credits: `models/qubd-one-up/CREDITS.md` |
 | `models/qubd-two-up` (also the build guide) | [QU-BD Two Up](https://printermuseum.xyz/qu-bd/two-up/), Revision C of 2014: QU-BD's own drawings, no named licence; QU-BD calls its designs open source and allows commercial use (RAMPS manual, page 3). Board: Printrboard Rev D by Printrbot, CC BY-SA 3.0. Joints, belts, wiring and bought parts are ours, CC BY-SA 4.0. Credits: `models/qubd-two-up/CREDITS.md` |
+| `models/makermex-mm1` (also the build guide) | [MakerMex MM1 1.5](https://github.com/MakerMex/MM1/tree/da014073), CC BY-NC-SA 4.0. Four extruder prints GPL v2, two belt clips CC BY-SA. Joints, belts, wiring, the drawn boards and the guide are ours, CC BY-NC-SA 4.0. Credits: `models/makermex-mm1/CREDITS.md` |
 
 `origin.json` in each model's folder says what was compared with the maker's files, and what differs and why. The designers have no part in this project.
 

@@ -1,14 +1,14 @@
 {
- "kind": "recreation",
- "title": "2014, Revision C",
- "maker": "QU-BD",
- "name": "QU-BD One Up",
- "source": "QU-BD One Up DXF drawings and assembly manual, Revision C",
- "check": {
-  "unchanged_parts": 156,
-  "model_sha256": "9f79c2a619500f65a45b10c76c445725ef8f0d0577629396318869cc1576e462",
-  "bought_parts_replaced": 2,
-  "source_sha256": "c664a898c7a4cff467350cd949bc817307a24afb050dea567a4c0785ababa2dd",
-  "differences": []
- }
+  "kind": "recreation",
+  "title": "2014, Revision C",
+  "maker": "QU-BD",
+  "name": "QU-BD One Up",
+  "source": "QU-BD One Up DXF drawings and assembly manual, Revision C",
+  "check": {
+    "unchanged_parts": 156,
+    "model_sha256": "40fc242d1b5aacaf613b8d9dc26293ed59721ef03c7db4a5f1bf610cfa02071d",
+    "bought_parts_replaced": 2,
+    "source_sha256": "c664a898c7a4cff467350cd949bc817307a24afb050dea567a4c0785ababa2dd",
+    "differences": []
+  }
 }

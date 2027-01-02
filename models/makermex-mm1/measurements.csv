@@ -1,0 +1,104 @@
+part,source,bounds_mm,volume_error_pct
+Tube B1,length and hole distances: PTR sheet-1,0.0,0.0036
+Tube F1,length and hole distances: PTR sheet-1,0.0,0.0054
+Tube H1,length and hole distances: PTR sheet-1,0.0,0.0045
+Tube D1,length and hole distances: PTR sheet-1,0.0,0.0045
+Tube A1,length and hole distances: PTR sheet-2,0.0,0.0073
+Tube C1,length and hole distances: PTR sheet-2,0.0,0.0073
+Tube G1,length and hole distances: PTR sheet-2,0.0,0.0128
+Tube E1,length and hole distances: PTR sheet-2,0.0,0.0128
+Tube B2,length and hole distances: PTR sheet-3,0.0,0.0073
+Tube F2,length and hole distances: PTR sheet-3,0.0,0.0137
+Tube H2,length and hole distances: PTR sheet-3,0.0,0.0119
+Tube D2,length and hole distances: PTR sheet-3,0.0,0.0073
+Tube B3,length and hole distances: PTR sheet-4,0.0,0.0036
+Tube D3,length and hole distances: PTR sheet-4,0.0,0.0036
+Tube H3,length and hole distances: PTR sheet-4,0.0,0.0036
+Tube F3,length and hole distances: PTR sheet-4 (140: countersunk for M3 flat head),0.0,0.0117
+Tube A2,length and hole distances: PTR sheet-5,0.0,0.0025
+Tube C2,length and hole distances: PTR sheet-5,0.0,0.0025
+Tube E2,length and hole distances: PTR sheet-5,0.0,0.0025
+Tube G2,length and hole distances: PTR sheet-5,0.0,0.0025
+Tube D2ex,length and hole distances: PTR sheet-6 and old guide sheet 4,0.0,0.001
+Tube D3ex,length and hole distances: PTR sheet-6 and old guide sheet 4,0.0,0.001
+Tube E2ex,length and hole distances: PTR sheet-6,0.0,0.001
+Tube H2ex,length and hole distances: PTR sheet-6 and old guide sheet 4,0.0,0.001
+Tube H3ex,length and hole distances: PTR sheet-6 and old guide sheet 4,0.0,0.001
+Tube G2ex,length and hole distances: PTR sheet-6,0.0,0.001
+Tube F3ex,length and hole distances: PTR sheet-6,0.0,0.0018
+Connector C top front left,Platform/STL/C-CONNECTOR-3.stl,0.0,0.0
+Connector C top back left,Platform/STL/C-CONNECTOR-3.stl,0.0,0.0
+Connector C bottom front left,Platform/STL/C-CONNECTOR-3.stl,0.0,0.0
+Connector C extension left,Platform/STL/C-CONNECTOR-3.stl,0.0,0.0
+Connector D middle front left,Platform/STL/D-CONNECTOR-4.stl,0.0,0.0
+Connector D bottom back left,Platform/STL/D-CONNECTOR-4.stl,0.0,0.0
+Connector E middle back left,Platform/STL/E-CONNECTOR-5.stl,0.0,0.0
+Filament rod support F left,Platform/STL/F-FILAMENT-ROD-SUPPORT.stl,0.0,-0.0
+Connector C top front right,Platform/STL/C-CONNECTOR-3.stl,0.0,0.0
+Connector C top back right,Platform/STL/C-CONNECTOR-3.stl,0.0,0.0
+Connector C bottom front right,Platform/STL/C-CONNECTOR-3.stl,0.0,0.0
+Connector C extension right,Platform/STL/C-CONNECTOR-3.stl,0.0,0.0
+Connector D middle front right,Platform/STL/D-CONNECTOR-4.stl,0.0,0.0
+Connector D bottom back right,Platform/STL/D-CONNECTOR-4.stl,0.0,0.0
+Connector E middle back right,Platform/STL/E-CONNECTOR-5.stl,0.0,0.0
+Filament rod support F right,Platform/STL/F-FILAMENT-ROD-SUPPORT.stl,0.0,-0.0
+Back upper support G left,Platform/STL/G-BACK UPPER.stl,0.0,0.0
+Front bearing support H left,Platform/STL/H-BEARING SUPPORT frontL.stl,0.0,0.0
+Lower rod support I left,Platform/STL/I-bearingsupport lowerL.stl,0.0,-0.0
+Back upper support G right,Platform/STL/G-BACK UPPER.stl,0.0,0.0
+Front bearing support H right,Platform/STL/H-BEARING SUPPORT frontL.stl,0.0,0.0
+Lower rod support I right,Platform/STL/I-bearingsupport lowerL.stl,0.0,-0.0
+XY motor mount L left,Platform/STL/L-XY-MOTOR-MOUNT.stl,0.0,0.0001
+XY motor mount L right,Platform/STL/L-XY-MOTOR-MOUNT.stl,0.0,0.0001
+Z motor mount M,Platform/STL/M-motor Z BALLSCREW-8 4 PUNTOS-2.stl,0.0,0.0011
+X front carriage J,Platform/STL/J-XY-CARRETE-1.2.stl,0.0,-0.0
+X front belt tensioner K,Platform/STL/K-XY-CARRIAGE-2.stl,0.0,0.0
+X back carriage J,Platform/STL/J-XY-CARRETE-1.2.stl,0.0,-0.0
+X back belt tensioner K,Platform/STL/K-XY-CARRIAGE-2.stl,0.0,0.0
+Y left carriage J,Platform/STL/J-XY-CARRETE-1.2.stl,0.0,-0.0
+Y left belt tensioner K,Platform/STL/K-XY-CARRIAGE-2.stl,0.0,0.0
+Y right carriage J,Platform/STL/J-XY-CARRETE-1.2.stl,0.0,-0.0
+Y right belt tensioner K,Platform/STL/K-XY-CARRIAGE-2.stl,0.0,0.0
+X motor belt clip,Platform/STL/Tough_Belt_Clip/gt2_clip_v3.stl,0.0,0.0005
+Y motor belt clip,Platform/STL/Tough_Belt_Clip/gt2_clip_v3.stl,0.0,0.0005
+Cross R,Platform/STL/R-cross.stl,0.0,-0.0005
+Module body Y,Single Module/STL/Y-HIGH TEMP MODULE BODY.stl,0.0002,-0.0001
+Fan housing Z,Single Module/STL/Z-HIGH TEMP MODULE FAN HOUSING.stl,0.0,0.0001
+Probe support,Single Module/STL/INDUCTIVE SUPPORT.stl,0.0,-0.0001
+Clip W left,Platform/STL/W-UNIVERSAL-CLIP.stl,0.076,0.0
+Clip W right,Platform/STL/W-UNIVERSAL-CLIP.stl,0.076,0.0
+Nozzle plate X,Single Module/DXF/X - SINGLE NOZZLE PLAQUE.dxf,0.0,0.0036
+Tube fitting,"photo mm1.jpg: brass, two hexagons",0.0,0.0448
+Sill,Aluminium Sill 2x1-4 in.dxf,0.0,0.052
+Tube P1,length and hole distances: PTR sheet-7,0.0,0.0051
+End cap A left,Platform/STL/A.stl,0.0,0.0
+Bed corner B left,Platform/STL/B-CONNECTOR-2.stl,0.0,-0.0
+Tube P2,length and hole distances: PTR sheet-7,0.0,0.0051
+End cap A right,Platform/STL/A.stl,0.0,0.0
+Bed corner B right,Platform/STL/B-CONNECTOR-2.stl,0.0,-0.0
+Tube P3,length and hole distances: PTR sheet-7,0.0,0.0035
+Isolation carpet,ISOLATION-CARPET 5MM.dxf,0.0,0.0014
+Platform,Aluminium platform 3mm.dxf,0.0,0.0028
+Extruder body N,Platform/STL/EXTRUDER/N.stl,0.0,0.0013
+Extruder idler O,Platform/STL/EXTRUDER/O.stl,0.0,-0.0001
+Large gear P,Platform/STL/EXTRUDER/P.stl,0.0,0.0789
+Small gear Q,Platform/STL/EXTRUDER/Q.stl,0.0001,-0.0037
+Panel left upper,Platform/DXF/ACRYLIC.dxf,0.0,0.0039
+Panel right upper,Platform/DXF/ACRYLIC.dxf,0.0,0.0031
+Panel left lower,Platform/DXF/ACRYLIC.dxf,0.0,0.0122
+Panel right lower,Platform/DXF/ACRYLIC.dxf,0.0,0.0107
+Panel front lower,Platform/DXF/ACRYLIC.dxf,0.0,0.0109
+Panel back lower,Platform/DXF/ACRYLIC.dxf,0.0,0.0072
+Panel back upper right,Platform/DXF/ACRYLIC.dxf,0.0,0.0065
+Panel back upper left,Platform/DXF/ACRYLIC.dxf,0.0,0.0051
+Floor panel,Platform/DXF/ACRYLIC.dxf,0.0,0.0024
+Corner panel upper left,Platform/DXF/ACRYLIC.dxf,0.0,0.006
+Corner panel upper right,Platform/DXF/ACRYLIC.dxf,0.0,0.006
+Corner panel lower left,Platform/DXF/ACRYLIC.dxf,0.0,0.0025
+Corner panel lower right,Platform/DXF/ACRYLIC.dxf,0.0,0.0025
+Board base plate,Platform/DXF/ACRYLIC.dxf,0.0,0.003
+Knob,Platform/STL/LCD Control Knob/KNOB.stl,0.0,-0.0002
+SD support S,Platform/STL/S-SD SUPPORT.stl,0.0,0.0002
+Z stop clamp U,Platform/STL/U-Z-MECH.stl,0.0,0.0009
+Cable holder V top,Platform/STL/V-CABLES-HOLDER.stl,0.0,-0.0
+Cable holder V low,Platform/STL/V-CABLES-HOLDER.stl,0.0,-0.0

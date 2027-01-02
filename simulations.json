@@ -27,7 +27,8 @@
 {"model": "kossel-mini", "title": "Mini Kossel", "about": "Johann C. Rocholl's small delta of 2013, move X, Y and Z by hand", "covers": true},
 {"model": "p3steel", "title": "P3Steel 2.0", "about": "Irobri's Prusa i3 with a frame of 3 mm sheet steel, move X, Y and Z by hand"},
 {"model": "qubd-one-up", "title": "QU-BD One Up", "about": "QU-BD's small kit printer of 2014, sold for 199 dollars, move X, Y and Z by hand"},
-{"model": "qubd-two-up", "title": "QU-BD Two Up", "about": "QU-BD's larger kit printer of 2014, move X, Y and Z by hand"}
+{"model": "qubd-two-up", "title": "QU-BD Two Up", "about": "QU-BD's larger kit printer of 2014, move X, Y and Z by hand"},
+{"model": "makermex-mm1", "title": "MakerMex MM1", "about": "a Mexican desktop printer of 2015, move X, Y and Z by hand", "covers": true}
 ],
 "guides": [
 {"build": "jubilee", "title": "Build the Jubilee", "about": "Sonya Vasquez' printer that changes its tools, version 2.2.2, in 220 steps, each with its parts", "card": "Put a Jubilee together step by step: 220 steps in 3D, each with the parts you need."},
@@ -37,6 +38,8 @@
 {"build": "engravinator", "title": "Build the Engravinator", "about": "A small laser engraver from printer parts, by Maniacal Labs: 127 steps", "card": "Build Maniacal Labs' laser engraver step by step: 127 steps in 3D, each with the parts you need and the maker's own photo."},
 {"build": "kossel-mini", "title": "Build the Mini Kossel", "about": "Johann C. Rocholl's small delta of 2013 in 82 steps, each with its parts", "card": "Put a Mini Kossel together step by step: 82 steps in 3D, each with the parts you need."},
 {"build": "p3steel", "title": "Build the P3Steel 2.0", "about": "The sheet-steel Prusa i3 from the first plate to the last plug in 140 steps, each with its parts", "card": "Put a P3Steel 2.0 together step by step: 140 steps in 3D, each with the parts you need."},
-{"build": "qubd-two-up", "title": "Build the QU-BD Two Up", "about": "QU-BD's kit in the order of its own manual in 71 steps, each with its parts", "card": "Put a QU-BD Two Up together step by step: 71 steps in 3D, each with the parts you need."}
+{"build": "qubd-two-up", "title": "Build the QU-BD Two Up", "about": "QU-BD's kit in the order of its own manual in 71 steps, each with its parts", "card": "Put a QU-BD Two Up together step by step: 71 steps in 3D, each with the parts you need."},
+{"build": "makermex-mm1", "title": "Build the MakerMex MM1", "about": "MakerMex's printer from its first tube to the last panel in 109 steps, each with its parts", "card": "Put a MakerMex MM1 together step by step: 109 steps in 3D, each with the parts you need."},
+{"build": "qubd-one-up", "title": "Build the QU-BD One Up", "about": "QU-BD's small kit in the order of its own manual in 84 steps, each with its parts", "card": "Put a QU-BD One Up together step by step: 84 steps in 3D, each with the parts you need."}
 ]
 }
