@@ -25,7 +25,8 @@
 {"model": "tiny-m", "title": "Tiny-M V4", "about": "A small CoreXY printer to build yourself, 2021, move X, Y and Z by hand", "covers": true},
 {"model": "mkvs", "title": "UltiBots Mini Kossel V-Slot", "about": "UltiBots' small delta kit of 2014, move X, Y and Z by hand", "covers": true},
 {"model": "kossel-mini", "title": "Mini Kossel", "about": "Johann C. Rocholl's small delta of 2013, move X, Y and Z by hand", "covers": true},
-{"model": "p3steel", "title": "P3Steel 2.0", "about": "Irobri's Prusa i3 with a frame of 3 mm sheet steel, move X, Y and Z by hand"}
+{"model": "p3steel", "title": "P3Steel 2.0", "about": "Irobri's Prusa i3 with a frame of 3 mm sheet steel, move X, Y and Z by hand"},
+{"model": "qubd-one-up", "title": "QU-BD One Up", "about": "QU-BD's small kit printer of 2014, sold for 199 dollars, move X, Y and Z by hand"}
 ],
 "guides": [
 {"build": "jubilee", "title": "Build the Jubilee", "about": "Sonya Vasquez' printer that changes its tools, version 2.2.2, in 220 steps, each with its parts", "card": "Put a Jubilee together step by step: 220 steps in 3D, each with the parts you need."},
